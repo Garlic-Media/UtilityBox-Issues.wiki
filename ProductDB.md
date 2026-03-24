@@ -29,3 +29,6 @@ Currently it can store:
 * Discount (Also displays the net-price in the box next to it)
 * Sales Price (can be auto-calculated, by pressing the button "Calculate").
 * Parts/Articles (This can be spare parts or addons, anything you like. The parts don't need to be articles in the system, but will use information from the product if it exists).
+
+## Next Steps:
+[Adding a Product](https://github.com/Garlic-Media/UtilityBox-Issues/wiki/Adding-a-Product)
