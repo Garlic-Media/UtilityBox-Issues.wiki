@@ -4,7 +4,8 @@
 3. Another prompt will ask for the product name (this is your name for the product) and supplier article number. Press "Okay" when done.
 4. The program will immediately push the new product to the database and then display in the window where you can make further changes.
 
-## Adding a package (a package acts like a product but is technically a group. Ex: Say you have a hoodie and sweat pants, they are separate products but you want to sell them as a package. You can then add a package that contains those products. The package then has independent pricing and information.)
+## Adding a package
+> A package acts like a product but is technically a group. Ex: Say you have a hoodie and sweat pants, they are separate products but you want to sell them as a package. You can then add a package that contains those products. The package then has independent pricing and information.
 1. Press the "Create New"-button.
 2. Input your package number and press "Okay".
 3. A prompt will show up and ask you to add the package name (this is your name for the package) and all the included products. Simple input each article number into the list. Once done, press "Okay".
