@@ -1,7 +1,7 @@
 # ProductDB
 The ProductDB has the ability to hold information about products.
 
-Features:
+## Features
 * Storing product information
 * Document Storage (Files can be stored on external FTP/SFTP server or locally. Can be opened or copied directly from the program to paste into emails etc. (Directly printing coming soon))
 * Picture Storage (Pictures can be stored on external FTP/SFTP server or locally. Can be viewed, opened or copied directly in the program to easily paste into emails etc. (Directly printing coming soon))
@@ -10,7 +10,7 @@ Features:
 * Import [soon] (importing product information from excel/pdf/text).
 * Export [soon] (exporting product information as a clean pdf with all data).
 
-Currently it can store:
+## Stored Data
 * Product Name
 * Article Number
 * Supplier Article Numbers
@@ -30,5 +30,10 @@ Currently it can store:
 * Sales Price (can be auto-calculated, by pressing the button "Calculate").
 * Parts/Articles (This can be spare parts or addons, anything you like. The parts don't need to be articles in the system, but will use information from the product if it exists).
 
-## Next Steps:
-[Adding a Product](https://github.com/Garlic-Media/UtilityBox-Issues/wiki/Adding-a-Product)
+## Adding Products
+There are a few ways to add products or packages.
+1. Creating a product by inputting the data manually.
+2. Creating a package by inputting the data manually.
+3. Importing product information from an excel-file.
+
+[Read More](https://github.com/Garlic-Media/UtilityBox-Issues/wiki/Adding-a-Product)
