@@ -1,3 +1,3 @@
-- Home
-- ProductDB
-    - Adding Products
+- [Home](https://github.com/Garlic-Media/UtilityBox-Issues/wiki)
+- [ProductDB](https://github.com/Garlic-Media/UtilityBox-Issues/wiki/ProductDB)
+    - [Adding Products](https://github.com/Garlic-Media/UtilityBox-Issues/wiki/Adding-a-Product)
